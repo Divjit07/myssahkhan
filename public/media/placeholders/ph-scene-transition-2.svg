@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 2400 1350">
+  <defs>
+    <linearGradient id="bg-1537982811" gradientTransform="rotate(282)">
+      <stop offset="0%" stop-color="#150c14" />
+      <stop offset="55%" stop-color="#4a1f42" />
+      <stop offset="100%" stop-color="#9a3f7d" />
+    </linearGradient>
+    <radialGradient id="spot-1537982811" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9a3f7d" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#9a3f7d" stop-opacity="0" />
+    </radialGradient>
+    
+    <filter id="grain-1537982811">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  
+  </defs>
+  <rect width="2400" height="1350" fill="url(#bg-1537982811)" />
+  <rect width="2400" height="1350" fill="url(#spot-1537982811)" />
+  <g><polygon points="435.2015521377325,0 562.0318225845695,0 815.6923634782434,1350 181.5410112440586,1350" fill="#9a3f7d" opacity="0.14" /><polygon points="2363.449746184051,0 2534.1487747505307,0 2875.54683188349,1350 2022.0516890510917,1350" fill="#9a3f7d" opacity="0.06" /><polygon points="426.877199113369,0 557.570008372888,0 818.9556268919259,1350 165.49158059433103,1350" fill="#9a3f7d" opacity="0.09" /><polygon points="1007.5206371024251,0 1092.785399582237,0 1263.3149245418608,1350 836.9911121428013,1350" fill="#9a3f7d" opacity="0.10" /><polygon points="1941.3409106433392,0 2015.9207515027374,0 2165.080433221534,1350 1792.1812289245427,1350" fill="#9a3f7d" opacity="0.12" /><polygon points="10.674578323960304,0 136.28139648400247,0 387.49503280408686,1350 -240.53905799612406,1350" fill="#9a3f7d" opacity="0.15" /><polygon points="1852.1095303818583,0 1946.4968651700765,0 2135.2715347465128,1350 1663.334860805422,1350" fill="#9a3f7d" opacity="0.10" /></g>
+  <g opacity="0.9">
+    <ellipse cx="1324.5530215278268" cy="432" rx="121.5" ry="139.725" fill="black" opacity="0.55" />
+    <path d="M 796.5530215278268 1350 C 796.5530215278268 747.9000000000001, 1113.3530215278267 626.4, 1324.5530215278268 614.25 C 1535.7530215278268 626.4, 1852.5530215278268 747.9000000000001, 1852.5530215278268 1350 Z" fill="black" opacity="0.5" />
+  </g>
+  <rect width="2400" height="1350" filter="url(#grain-1537982811)" opacity="0.6" />
+  <text x="16" y="1334" font-family="ui-monospace, monospace" font-size="33.6" fill="#f3ede2" opacity="0.35">ph · scene.transitions[2]</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 2400 1350">
+  <defs>
+    <linearGradient id="bg-1537982814" gradientTransform="rotate(32)">
+      <stop offset="0%" stop-color="#0a0908" />
+      <stop offset="55%" stop-color="#1c1719" />
+      <stop offset="100%" stop-color="#3a2a1c" />
+    </linearGradient>
+    <radialGradient id="spot-1537982814" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3a2a1c" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#3a2a1c" stop-opacity="0" />
+    </radialGradient>
+    
+    <filter id="grain-1537982814">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  
+  </defs>
+  <rect width="2400" height="1350" fill="url(#bg-1537982814)" />
+  <rect width="2400" height="1350" fill="url(#spot-1537982814)" />
+  <g><polygon points="2382.7091440558434,0 2516.1430316492915,0 2783.010806836188,1350 2115.841368868947,1350" fill="#3a2a1c" opacity="0.15" /><polygon points="1290.1909813284874,0 1414.4311762209982,0 1662.9115660060197,1350 1041.7105915434659,1350" fill="#3a2a1c" opacity="0.07" /><polygon points="914.8925067856908,0 1065.6340242717415,0 1367.117059243843,1350 613.4094718135893,1350" fill="#3a2a1c" opacity="0.06" /><polygon points="92.20851045101881,0 229.7976778987795,0 504.9760127943009,1350 -182.9698244445026,1350" fill="#3a2a1c" opacity="0.13" /><polygon points="952.7067013084888,0 1144.3675172869116,0 1527.6891492437571,1350 569.3850693516433,1350" fill="#3a2a1c" opacity="0.10" /></g>
+  
+  <rect width="2400" height="1350" filter="url(#grain-1537982814)" opacity="0.6" />
+  <text x="16" y="1334" font-family="ui-monospace, monospace" font-size="33.6" fill="#f3ede2" opacity="0.35">ph · scene.transitions[5]</text>
+</svg>

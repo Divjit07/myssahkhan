@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2500" viewBox="0 0 2000 2500">
+  <defs>
+    <linearGradient id="bg-1669318670" gradientTransform="rotate(121)">
+      <stop offset="0%" stop-color="#1c1719" />
+      <stop offset="55%" stop-color="#3a2a1c" />
+      <stop offset="100%" stop-color="#cda45e" />
+    </linearGradient>
+    <radialGradient id="spot-1669318670" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#cda45e" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#cda45e" stop-opacity="0" />
+    </radialGradient>
+    
+    <filter id="grain-1669318670">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  
+  </defs>
+  <rect width="2000" height="2500" fill="url(#bg-1669318670)" />
+  <rect width="2000" height="2500" fill="url(#spot-1669318670)" />
+  <g><polygon points="739.0907946974039,0 825.0300982408226,0 996.9087053276598,2500 567.2121876105666,2500" fill="#cda45e" opacity="0.16" /><polygon points="212.51341700553894,0 353.2650114642456,0 634.768200381659,2500 -68.98977191187441,2500" fill="#cda45e" opacity="0.10" /><polygon points="1028.903621248901,0 1101.8963322183117,0 1247.8817541571334,2500 882.9181993100792,2500" fill="#cda45e" opacity="0.12" /><polygon points="804.3675781227648,0 954.8782301973552,0 1255.8995343465358,2500 503.3462739735842,2500" fill="#cda45e" opacity="0.06" /><polygon points="1971.0439341142774,0 2049.456269494258,0 2206.280940254219,2500 1814.2192633543164,2500" fill="#cda45e" opacity="0.07" /><polygon points="1173.387506045401,0 1254.5108456537127,0 1416.757524870336,2500 1011.1408268287778,2500" fill="#cda45e" opacity="0.12" /></g>
+  <g opacity="0.9">
+    <ellipse cx="1231.6407478880137" cy="800" rx="225" ry="258.75" fill="black" opacity="0.55" />
+    <path d="M 791.6407478880137 2500 C 791.6407478880137 1385, 1055.6407478880137 1160, 1231.6407478880137 1137.5 C 1407.6407478880137 1160, 1671.6407478880137 1385, 1671.6407478880137 2500 Z" fill="black" opacity="0.5" />
+  </g>
+  <rect width="2000" height="2500" filter="url(#grain-1669318670)" opacity="0.6" />
+  <text x="16" y="2484" font-family="ui-monospace, monospace" font-size="28" fill="#f3ede2" opacity="0.35">ph · hero.portrait</text>
+</svg>

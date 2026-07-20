@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+  <defs>
+    <linearGradient id="bg-1877961542" gradientTransform="rotate(218)">
+      <stop offset="0%" stop-color="#0a0908" />
+      <stop offset="55%" stop-color="#1c1719" />
+      <stop offset="100%" stop-color="#3a2a1c" />
+    </linearGradient>
+    <radialGradient id="spot-1877961542" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3a2a1c" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#3a2a1c" stop-opacity="0" />
+    </radialGradient>
+    
+    <filter id="grain-1877961542">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  
+  </defs>
+  <rect width="2400" height="1600" fill="url(#bg-1877961542)" />
+  <rect width="2400" height="1600" fill="url(#spot-1877961542)" />
+  <g><polygon points="2290.8789955079556,0 2388.7242378741503,0 2584.4147226065397,1600 2095.188510775566,1600" fill="#3a2a1c" opacity="0.11" /><polygon points="1136.646405234933,0 1288.218472821638,0 1591.3626079950482,1600 833.5022700615227,1600" fill="#3a2a1c" opacity="0.09" /><polygon points="439.60299119353294,0 512.7542569097131,0 659.0567883420736,1600 293.30045976117253,1600" fill="#3a2a1c" opacity="0.08" /><polygon points="626.5027849003673,0 784.3083043657243,0 1099.9193432964385,1600 310.89174596965313,1600" fill="#3a2a1c" opacity="0.15" /><polygon points="1065.9025887027383,0 1161.8151938896626,0 1353.6404042635113,1600 874.0773783288896,1600" fill="#3a2a1c" opacity="0.12" /><polygon points="1197.74548150599,0 1359.3291572649032,0 1682.4965087827295,1600 874.5781299881637,1600" fill="#3a2a1c" opacity="0.12" /></g>
+  
+  <rect width="2400" height="1600" filter="url(#grain-1877961542)" opacity="0.6" />
+  <text x="16" y="1584" font-family="ui-monospace, monospace" font-size="33.6" fill="#f3ede2" opacity="0.35">ph · hero.bgTexture</text>
+</svg>

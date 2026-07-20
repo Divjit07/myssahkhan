@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg--1654767762" gradientTransform="rotate(127)">
+      <stop offset="0%" stop-color="#150c14" />
+      <stop offset="55%" stop-color="#4a1f42" />
+      <stop offset="100%" stop-color="#9a3f7d" />
+    </linearGradient>
+    <radialGradient id="spot--1654767762" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9a3f7d" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#9a3f7d" stop-opacity="0" />
+    </radialGradient>
+    
+    <filter id="grain--1654767762">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg--1654767762)" />
+  <rect width="1920" height="1080" fill="url(#spot--1654767762)" />
+  <g><polygon points="1644.2876082658768,0 1714.0119784086942,0 1853.4607186943292,1080 1504.8388679802417,1080" fill="#9a3f7d" opacity="0.12" /><polygon points="1787.3714724183083,0 1848.6373094156384,0 1971.1689834102988,1080 1664.8397984236478,1080" fill="#9a3f7d" opacity="0.12" /><polygon points="1303.2415656745434,0 1394.646012841165,0 1577.4549071744084,1080 1120.4326713413,1080" fill="#9a3f7d" opacity="0.14" /><polygon points="135.92415645718575,0 287.0180593416095,0 589.205865110457,1080 -166.26364931166177,1080" fill="#9a3f7d" opacity="0.16" /><polygon points="1399.1445435583591,0 1522.544936223328,0 1769.345721553266,1080 1152.3437582284212,1080" fill="#9a3f7d" opacity="0.06" /></g>
+  <g opacity="0.9">
+    <ellipse cx="851.8174965977668" cy="345.6" rx="97.2" ry="111.78" fill="black" opacity="0.55" />
+    <path d="M 429.4174965977668 1080 C 429.4174965977668 598.32, 682.8574965977667 501.12, 851.8174965977668 491.40000000000003 C 1020.7774965977668 501.12, 1274.2174965977667 598.32, 1274.2174965977667 1080 Z" fill="black" opacity="0.5" />
+  </g>
+  <rect width="1920" height="1080" filter="url(#grain--1654767762)" opacity="0.6" />
+  <text x="16" y="1064" font-family="ui-monospace, monospace" font-size="26.88" fill="#f3ede2" opacity="0.35">ph · stage.performance02</text>
+</svg>

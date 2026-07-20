@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg--1509357274" gradientTransform="rotate(27)">
+      <stop offset="0%" stop-color="#1c1719" />
+      <stop offset="55%" stop-color="#3a2a1c" />
+      <stop offset="100%" stop-color="#cda45e" />
+    </linearGradient>
+    <radialGradient id="spot--1509357274" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#cda45e" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#cda45e" stop-opacity="0" />
+    </radialGradient>
+    
+    <filter id="grain--1509357274">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg--1509357274)" />
+  <rect width="1200" height="630" fill="url(#spot--1509357274)" />
+  <g><polygon points="448.5601323656738,0 519.1070247804746,0 660.2008096100762,630 307.46634753607213,630" fill="#cda45e" opacity="0.06" /><polygon points="90.61225159093738,0 181.6243095220998,0 363.6484253844246,630 -91.41186427138746,630" fill="#cda45e" opacity="0.08" /><polygon points="1155.790435988456,0 1240.1235967632383,0 1408.789918312803,630 987.1241144388914,630" fill="#cda45e" opacity="0.06" /><polygon points="770.5576445907354,0 811.6411629170179,0 893.8081995695829,630 688.3906079381704,630" fill="#cda45e" opacity="0.14" /><polygon points="614.0614933334291,0 707.352091007866,0 893.9332863567397,630 427.48029798455536,630" fill="#cda45e" opacity="0.15" /></g>
+  <g opacity="0.9">
+    <ellipse cx="717.8313986118882" cy="201.6" rx="56.699999999999996" ry="65.20499999999998" fill="black" opacity="0.55" />
+    <path d="M 453.8313986118882 630 C 453.8313986118882 349.02, 612.2313986118882 292.32, 717.8313986118882 286.65 C 823.4313986118882 292.32, 981.8313986118882 349.02, 981.8313986118882 630 Z" fill="black" opacity="0.5" />
+  </g>
+  <rect width="1200" height="630" filter="url(#grain--1509357274)" opacity="0.6" />
+  <text x="16" y="614" font-family="ui-monospace, monospace" font-size="16.8" fill="#f3ede2" opacity="0.35">ph · og.image</text>
+</svg>

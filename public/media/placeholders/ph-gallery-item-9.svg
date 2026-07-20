@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600">
+  <defs>
+    <linearGradient id="bg--697861414" gradientTransform="rotate(244)">
+      <stop offset="0%" stop-color="#150c14" />
+      <stop offset="55%" stop-color="#4a1f42" />
+      <stop offset="100%" stop-color="#9a3f7d" />
+    </linearGradient>
+    <radialGradient id="spot--697861414" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9a3f7d" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#9a3f7d" stop-opacity="0" />
+    </radialGradient>
+    
+    <filter id="grain--697861414">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  
+  </defs>
+  <rect width="1600" height="1600" fill="url(#bg--697861414)" />
+  <rect width="1600" height="1600" fill="url(#spot--697861414)" />
+  <g><polygon points="38.748352229595184,0 92.18073531240225,0 199.04550147801638,1600 -68.11641393601894,1600" fill="#9a3f7d" opacity="0.08" /><polygon points="749.0954972803593,0 863.8750557154417,0 1093.4341725856066,1600 519.5363804101944,1600" fill="#9a3f7d" opacity="0.08" /><polygon points="328.66679020226,0 395.2930858284235,0 528.5456770807505,1600 195.41419894993305,1600" fill="#9a3f7d" opacity="0.08" /><polygon points="1036.416094750166,0 1144.853426657617,0 1361.7280904725194,1600 819.5414309352636,1600" fill="#9a3f7d" opacity="0.13" /><polygon points="1599.0296587347984,0 1671.3134807646275,0 1815.8811248242855,1600 1454.4620146751404,1600" fill="#9a3f7d" opacity="0.12" /><polygon points="871.7278271913528,0 936.6404336057603,0 1066.4656464345753,1600 741.9026143625379,1600" fill="#9a3f7d" opacity="0.08" /></g>
+  <g opacity="0.9">
+    <ellipse cx="563.9586280286312" cy="512" rx="144" ry="165.6" fill="black" opacity="0.55" />
+    <path d="M 211.9586280286312 1600 C 211.9586280286312 886.4000000000001, 423.1586280286312 742.4, 563.9586280286312 728 C 704.7586280286312 742.4, 915.9586280286312 886.4000000000001, 915.9586280286312 1600 Z" fill="black" opacity="0.5" />
+  </g>
+  <rect width="1600" height="1600" filter="url(#grain--697861414)" opacity="0.6" />
+  <text x="16" y="1584" font-family="ui-monospace, monospace" font-size="22.400000000000002" fill="#f3ede2" opacity="0.35">ph · gallery.items[9]</text>
+</svg>

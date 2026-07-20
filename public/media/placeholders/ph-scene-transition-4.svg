@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 2400 1350">
+  <defs>
+    <linearGradient id="bg-1537982813" gradientTransform="rotate(293)">
+      <stop offset="0%" stop-color="#1c1719" />
+      <stop offset="55%" stop-color="#3a2a1c" />
+      <stop offset="100%" stop-color="#cda45e" />
+    </linearGradient>
+    <radialGradient id="spot-1537982813" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#cda45e" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#cda45e" stop-opacity="0" />
+    </radialGradient>
+    
+    <filter id="grain-1537982813">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  
+  </defs>
+  <rect width="2400" height="1350" fill="url(#bg-1537982813)" />
+  <rect width="2400" height="1350" fill="url(#spot-1537982813)" />
+  <g><polygon points="36.22064609080553,0 189.03612313605845,0 494.6670772265643,1350 -269.4103079997003,1350" fill="#cda45e" opacity="0.11" /><polygon points="1871.1545979604125,0 2054.807621480897,0 2422.113668521866,1350 1503.8485509194434,1350" fill="#cda45e" opacity="0.10" /><polygon points="1362.9931742325425,0 1436.4207173399627,0 1583.2758035548031,1350 1216.138088017702,1350" fill="#cda45e" opacity="0.15" /><polygon points="1178.902050666511,0 1296.646172868088,0 1532.1344172712415,1350 943.4138062633574,1350" fill="#cda45e" opacity="0.16" /><polygon points="1192.1320103108883,0 1266.458749126643,0 1415.1122267581522,1350 1043.478532679379,1350" fill="#cda45e" opacity="0.09" /></g>
+  <g opacity="0.9">
+    <ellipse cx="1338.9842754788697" cy="432" rx="121.5" ry="139.725" fill="black" opacity="0.55" />
+    <path d="M 810.9842754788697 1350 C 810.9842754788697 747.9000000000001, 1127.7842754788696 626.4, 1338.9842754788697 614.25 C 1550.1842754788697 626.4, 1866.9842754788697 747.9000000000001, 1866.9842754788697 1350 Z" fill="black" opacity="0.5" />
+  </g>
+  <rect width="2400" height="1350" filter="url(#grain-1537982813)" opacity="0.6" />
+  <text x="16" y="1334" font-family="ui-monospace, monospace" font-size="33.6" fill="#f3ede2" opacity="0.35">ph · scene.transitions[4]</text>
+</svg>
