@@ -51,8 +51,14 @@ export function Music() {
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {music.videos.map((video, i) => {
-          const thumb = assets.music.videoThumbs[i];
+          const registryThumb = assets.music.videoThumbs[i];
           const available = Boolean(video.videoId);
+          // Prefer YouTube's own thumbnail whenever a real video ID is set —
+          // the registry placeholder is just a fallback until a dedicated
+          // thumbnail asset is provided.
+          const thumb = video.videoId
+            ? { src: `https://i.ytimg.com/vi/${video.videoId}/hqdefault.jpg`, alt: video.title, focalPoint: "50% 50%" }
+            : registryThumb;
           return (
             <div
               key={video.title}

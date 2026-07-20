@@ -75,13 +75,13 @@ export function Hero() {
           <h1
             ref={headlineRef}
             data-hero-reveal
-            className="font-display text-display-xl font-medium text-ivory"
+            className="font-display text-display-xl font-bold tracking-tight text-ivory"
           >
             {hero.headline}
           </h1>
         </div>
         <div className="overflow-hidden">
-          <p data-hero-reveal className="max-w-xl text-lg text-ivory-dim sm:text-xl">
+          <p data-hero-reveal className="max-w-xl font-display text-lg italic text-ivory-dim sm:text-xl">
             {hero.statement}
           </p>
         </div>

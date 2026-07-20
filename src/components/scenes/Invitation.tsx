@@ -43,10 +43,10 @@ export function Invitation() {
       <div data-invite-reveal>
         <Eyebrow>{invitation.eyebrow}</Eyebrow>
       </div>
-      <h2 data-invite-reveal className="font-display text-display-xl font-medium text-ivory">
+      <h2 data-invite-reveal className="font-display text-display-xl font-bold tracking-tight text-ivory">
         {invitation.heading}
       </h2>
-      <p data-invite-reveal className="max-w-xl text-lg text-ivory-dim">
+      <p data-invite-reveal className="max-w-xl font-display text-lg italic text-ivory-dim">
         {invitation.statement}
       </p>
       <div data-invite-reveal className="pt-2">

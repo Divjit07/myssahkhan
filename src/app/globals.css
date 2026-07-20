@@ -15,7 +15,7 @@
   --color-violet: #4a4658;
   --color-danger: #c26a4c;
 
-  --font-display: var(--font-playfair);
+  --font-display: var(--font-bodoni);
   --font-body: var(--font-manrope);
 
   --ease-curtain: cubic-bezier(0.65, 0, 0.15, 1);
@@ -83,7 +83,7 @@ a, button {
 .text-display-xl {
   font-size: clamp(3.5rem, 4vw + 2.5rem, 9rem);
   line-height: 0.92;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
 .text-display-lg {

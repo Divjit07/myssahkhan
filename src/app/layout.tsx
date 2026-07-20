@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Manrope } from "next/font/google";
+import { Bodoni_Moda, Manrope } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
@@ -10,10 +10,14 @@ import { Nav } from "@/components/Nav";
 import { site, socials } from "@/content/copy";
 import { assets } from "@/content/assets";
 
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
+// A real fashion-editorial serif (the Bodoni family is what Vogue/Bazaar-
+// style mastheads are actually built from) instead of Playfair Display,
+// which reads as the default "elegant template" font used everywhere.
+const bodoni = Bodoni_Moda({
+  variable: "--font-bodoni",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "900"],
+  weight: ["400", "500", "600", "700", "800", "900"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 
@@ -68,7 +72,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${playfair.variable} ${manrope.variable} h-full antialiased`}>
+    <html lang="en" className={`${bodoni.variable} ${manrope.variable} h-full antialiased`}>
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </head>

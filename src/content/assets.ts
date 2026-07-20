@@ -34,6 +34,7 @@ export interface AssetSlot {
 }
 
 const PH = "/media/placeholders";
+const REAL = "/media/photography";
 
 function img(
   id: string,
@@ -46,81 +47,128 @@ function img(
   return { id, type: "image", src: `${PH}/${file}`, alt, width, height, focalPoint, isPlaceholder: true };
 }
 
+/** Real client photography (AI-generated, likeness-referenced) — same shape as `img()` but not a placeholder. */
+function photo(
+  id: string,
+  file: string,
+  alt: string,
+  width: number,
+  height: number,
+  focalPoint = "50% 50%",
+): AssetSlot {
+  return { id, type: "image", src: `${REAL}/${file}`, alt, width, height, focalPoint, isPlaceholder: false };
+}
+
 export const assets = {
   hero: {
-    portrait: img(
+    portrait: photo(
       "hero.portrait",
-      "ph-hero-portrait.svg",
-      "Myssah on stage under warm spotlight, mid-performance",
-      2000,
-      2500,
-      "50% 25%",
+      "myssah-iifa-raw.jpg",
+      "Myssah at the IIFA Awards green carpet, Toronto",
+      2752,
+      1536,
+      "48% 25%",
     ),
-    bgTexture: img("hero.bgTexture", "ph-hero-bg-texture.svg", "Abstract stage light texture", 2400, 1600),
+    bgTexture: photo(
+      "hero.bgTexture",
+      "myssah-empty-stage.jpg",
+      "Empty concert stage before the show, single warm spotlight and haze",
+      2752,
+      1536,
+      "50% 40%",
+    ),
   },
   story: {
-    portrait01: img(
+    portrait01: photo(
       "story.portrait01",
-      "ph-story-portrait-01.svg",
-      "Editorial portrait of Myssah, first look",
-      1500,
-      2000,
-      "50% 30%",
+      "myssah-bw-portrait.jpg",
+      "Editorial black-and-white portrait of Myssah",
+      1152,
+      1536,
+      "50% 25%",
     ),
-    portrait02: img(
+    portrait02: photo(
       "story.portrait02",
-      "ph-story-portrait-02.svg",
-      "Editorial portrait of Myssah, second look",
-      1500,
-      2000,
-      "50% 30%",
+      "myssah-crowd-clap.jpg",
+      "Myssah on stage, clapping toward the crowd",
+      1024,
+      858,
+      "50% 25%",
     ),
   },
   stage: {
-    performance01: img(
+    performance01: photo(
       "stage.performance01",
-      "ph-stage-performance-01.svg",
-      "Live performance moment, wide stage shot",
-      1920,
-      1080,
+      "myssah-stage-01.jpg",
+      "Myssah performing live, eyes closed, warm stage light",
+      2752,
+      1536,
+      "45% 40%",
     ),
-    performance02: img(
+    performance02: photo(
       "stage.performance02",
-      "ph-stage-performance-02.svg",
-      "Live performance moment, crowd energy",
-      1920,
-      1080,
+      "myssah-stage-02.jpg",
+      "Myssah performing live, wide shot with warm stage light",
+      2752,
+      1536,
+      "40% 40%",
     ),
-    performance03: img(
+    performance03: photo(
       "stage.performance03",
-      "ph-stage-performance-03.svg",
-      "Live performance moment, closing number",
-      1920,
-      1080,
+      "myssah-crowd-reach.jpg",
+      "Myssah reaching out to the crowd, warm stage light",
+      1024,
+      858,
+      "40% 40%",
     ),
   },
   music: {
-    videoThumbs: [1, 2, 3, 4, 5, 6].map((n) =>
-      img(`music.videoThumbs[${n}]`, `ph-music-thumb-${n}.svg`, `Performance video thumbnail ${n}`, 1280, 720),
-    ),
+    videoThumbs: [
+      ...[1, 2, 3].map((n) =>
+        img(`music.videoThumbs[${n}]`, `ph-music-thumb-${n}.svg`, `Performance video thumbnail ${n}`, 1280, 720),
+      ),
+      photo("music.videoThumbs[4]", "myssah-studio-console.jpg", "Myssah in the recording studio", 1024, 858, "40% 35%"),
+      photo("music.videoThumbs[5]", "myssah-singing-mic.jpg", "Myssah singing live, eyes closed", 1024, 858, "35% 35%"),
+      photo("music.videoThumbs[6]", "myssah-award-gesture.jpg", "Myssah performing live on an award-show stage", 1024, 858, "45% 30%"),
+    ] as AssetSlot[],
   },
   gallery: {
-    items: Array.from({ length: 12 }, (_, i) => i + 1).map((n) => {
-      const w = n % 3 === 0 ? 1600 : 1200;
-      const h = n % 4 === 0 ? 1500 : 1600;
-      return img(`gallery.items[${n}]`, `ph-gallery-item-${n}.svg`, `Gallery photo ${n} of Myssah`, w, h);
-    }),
+    items: [
+      photo("gallery.items[1]", "myssah-gown-02.jpg", "Myssah in a flowing dark gown, mid-turn", 2752, 1536, "45% 30%"),
+      photo("gallery.items[2]", "myssah-gown-01.jpg", "Myssah in a flowing dark gown, mid-turn", 2752, 1536, "48% 30%"),
+      photo("gallery.items[3]", "myssah-candid-01.jpg", "Myssah backstage, candid black-and-white", 2752, 1536, "55% 40%"),
+      photo("gallery.items[4]", "myssah-candid-02.jpg", "Myssah backstage, candid black-and-white", 2752, 1536, "50% 45%"),
+      photo("gallery.items[5]", "myssah-mic-detail.jpg", "Detail shot, hand resting on a vintage microphone", 2752, 1536, "40% 50%"),
+      photo("gallery.items[6]", "myssah-stage-03.jpg", "Myssah performing live at a vintage microphone stand", 2752, 1536, "48% 35%"),
+      photo("gallery.items[7]", "myssah-jewelry-detail.jpg", "Detail shot, Myssah adjusting an earring", 1024, 858, "45% 40%"),
+      photo("gallery.items[8]", "myssah-crowd-clap.jpg", "Myssah on stage, clapping toward the crowd", 1024, 858, "50% 40%"),
+      photo("gallery.items[9]", "myssah-stage-01.jpg", "Myssah performing live, eyes closed, warm stage light", 2752, 1536, "45% 40%"),
+      photo("gallery.items[10]", "myssah-stage-02.jpg", "Myssah performing live, wide shot with warm stage light", 2752, 1536, "40% 40%"),
+      photo("gallery.items[11]", "myssah-studio-console.jpg", "Myssah in the recording studio", 1024, 858, "40% 35%"),
+      photo("gallery.items[12]", "myssah-award-gesture.jpg", "Myssah performing live on an award-show stage", 1024, 858, "45% 30%"),
+    ] as AssetSlot[],
   },
   booking: {
-    bgImage: img("booking.bgImage", "ph-booking-bg.svg", "Abstract stage light backdrop for booking page", 2400, 1600),
-  },
-  scene: {
-    transitions: [1, 2, 3, 4, 5].map((n) =>
-      img(`scene.transitions[${n}]`, `ph-scene-transition-${n}.svg`, `Storyboard background layer ${n}`, 2400, 1350),
+    bgImage: photo(
+      "booking.bgImage",
+      "myssah-empty-stage.jpg",
+      "Empty concert stage before the show, single warm spotlight and haze",
+      2752,
+      1536,
+      "50% 40%",
     ),
   },
+  scene: {
+    transitions: [
+      photo("scene.transitions[1]", "myssah-candid-02.jpg", "Myssah backstage, candid black-and-white", 2752, 1536, "50% 45%"),
+      photo("scene.transitions[2]", "myssah-empty-stage.jpg", "Empty concert stage, warm spotlight and haze", 2752, 1536, "50% 40%"),
+      photo("scene.transitions[3]", "myssah-stage-02.jpg", "Myssah performing live, wide shot with warm stage light", 2752, 1536, "40% 40%"),
+      photo("scene.transitions[4]", "myssah-crowd-reach.jpg", "Myssah reaching out to the crowd, warm stage light", 1024, 858, "40% 40%"),
+      photo("scene.transitions[5]", "myssah-gown-01.jpg", "Myssah in a flowing dark gown, mid-turn", 2752, 1536, "48% 30%"),
+    ] as AssetSlot[],
+  },
   og: {
-    image: img("og.image", "ph-og-image.svg", "Myssah — official artist site", 1200, 630),
+    image: photo("og.image", "myssah-og-image.jpg", "Myssah — official artist site", 1200, 630),
   },
 } as const;
 

@@ -83,7 +83,7 @@ export function Story() {
           </div>
         </div>
 
-        <div className="flex flex-1 flex-col gap-6">
+        <div className="flex min-w-0 flex-1 flex-col gap-6">
           <SectionHeading eyebrow={story.eyebrow}>{story.heading}</SectionHeading>
 
           <div className="flex flex-col gap-4">

@@ -15,7 +15,7 @@ export function SectionHeading({
   return (
     <div className={clsx("flex flex-col gap-3", align === "center" && "items-center text-center", className)}>
       {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
-      <h2 className="text-display-lg font-display font-medium text-ivory text-balance">{children}</h2>
+      <h2 className="text-display-lg font-display font-bold tracking-tight text-ivory text-balance">{children}</h2>
     </div>
   );
 }
