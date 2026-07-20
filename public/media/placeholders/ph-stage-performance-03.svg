@@ -1,29 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
   <defs>
-    <linearGradient id="bg--1654767761" gradientTransform="rotate(172)">
-      <stop offset="0%" stop-color="#1c1719" />
-      <stop offset="55%" stop-color="#3a2a1c" />
-      <stop offset="100%" stop-color="#cda45e" />
-    </linearGradient>
-    <radialGradient id="spot--1654767761" cx="50%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#cda45e" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#cda45e" stop-opacity="0" />
+    <radialGradient id="bg--1654767761" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#1c1815" />
+      <stop offset="100%" stop-color="#141210" />
     </radialGradient>
+    <radialGradient id="whisper--1654767761" cx="49.56927786115557%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a3895f" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#a3895f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vignette--1654767761" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="75%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4" />
+    </linearGradient>
     
     <filter id="grain--1654767761">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
       <feComposite operator="over" in2="SourceGraphic"/>
     </filter>
   
   </defs>
   <rect width="1920" height="1080" fill="url(#bg--1654767761)" />
-  <rect width="1920" height="1080" fill="url(#spot--1654767761)" />
-  <g><polygon points="426.50899574160576,0 548.6268386676908,0 792.8625245198607,1080 182.27330988943575,1080" fill="#cda45e" opacity="0.15" /><polygon points="1371.633226275444,0 1485.079663990438,0 1711.9725394204258,1080 1144.740350845456,1080" fill="#cda45e" opacity="0.15" /><polygon points="1494.7373709082603,0 1599.886101937294,0 1810.1835639953613,1080 1284.439908850193,1080" fill="#cda45e" opacity="0.12" /><polygon points="1571.3587667047977,0 1653.816633863747,0 1818.7323681816458,1080 1406.443032386899,1080" fill="#cda45e" opacity="0.06" /><polygon points="1059.631089270115,0 1210.097446283698,0 1511.0301603108646,1080 758.6983752429485,1080" fill="#cda45e" opacity="0.08" /></g>
-  <g opacity="0.9">
-    <ellipse cx="1011.6297723948954" cy="345.6" rx="97.2" ry="111.78" fill="black" opacity="0.55" />
-    <path d="M 589.2297723948955 1080 C 589.2297723948955 598.32, 842.6697723948954 501.12, 1011.6297723948954 491.40000000000003 C 1180.5897723948954 501.12, 1434.0297723948954 598.32, 1434.0297723948954 1080 Z" fill="black" opacity="0.5" />
+  <rect width="1920" height="1080" fill="url(#whisper--1654767761)" />
+  <g>
+    <ellipse cx="951.7301349341869" cy="324" rx="75.60000000000001" ry="86.94" fill="black" opacity="0.4" />
+    <path d="M 663.7301349341869 1080 C 663.7301349341869 535.6800000000001, 850.930134934187 452.52, 951.7301349341869 444.96000000000004 C 1052.530134934187 452.52, 1239.730134934187 535.6800000000001, 1239.730134934187 1080 Z" fill="black" opacity="0.35" />
   </g>
-  <rect width="1920" height="1080" filter="url(#grain--1654767761)" opacity="0.6" />
-  <text x="16" y="1064" font-family="ui-monospace, monospace" font-size="26.88" fill="#f3ede2" opacity="0.35">ph · stage.performance03</text>
+  <rect width="1920" height="1080" fill="url(#vignette--1654767761)" />
+  <rect width="1920" height="1080" filter="url(#grain--1654767761)" opacity="0.5" />
+  <rect x="38.4" y="21.6" width="1843.1999999999998" height="1036.8" fill="none" stroke="#f3efe6" stroke-opacity="0.08" stroke-width="1" />
+  <text x="16" y="1064" font-family="ui-monospace, monospace" font-size="23.04" fill="#f3efe6" opacity="0.28">ph · stage.performance03</text>
 </svg>

@@ -81,7 +81,7 @@ export function Stage() {
             ref={(el) => {
               layerRefs.current[i] = el;
             }}
-            className={`absolute aspect-video overflow-hidden rounded-sm shadow-2xl ${layer.className}`}
+            className={`absolute aspect-video overflow-hidden ${layer.className}`}
           >
             <Image
               src={layer.asset.src}
@@ -95,33 +95,36 @@ export function Stage() {
         ))}
       </div>
 
-      <div className="relative mx-auto flex w-full max-w-4xl flex-col gap-10 rounded-lg bg-void/40 p-6 backdrop-blur-sm sm:p-10">
+      <div className="relative mx-auto flex w-full max-w-4xl flex-col gap-14 border border-ivory/10 bg-void/60 px-6 py-12 backdrop-blur-md sm:px-14 sm:py-16">
         <SectionHeading eyebrow={stage.eyebrow} align="center">
           {stage.heading}
         </SectionHeading>
 
-        <div className="grid gap-6 sm:grid-cols-3">
+        <div className="grid divide-y divide-ivory/10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
           {stage.highlights.map((h) => (
-            <div key={h.label} className="rounded-sm border border-ivory/10 p-5 text-center">
-              <p className="font-display text-xl text-gold-bright">{h.label}</p>
-              <p className="mt-2 text-sm text-ivory-dim">{h.detail}</p>
+            <div key={h.label} className="flex flex-col items-center gap-2 px-6 py-6 text-center first:pt-0 sm:py-0">
+              <p className="font-display text-lg text-ivory">{h.label}</p>
+              <p className="text-xs tracking-wide text-ivory-dim">{h.detail}</p>
             </div>
           ))}
         </div>
 
-        <ul className="flex flex-wrap justify-center gap-3">
-          {stage.artists.map((artist, i) => (
-            <li
-              key={artist}
-              ref={(el) => {
-                artistRefs.current[i] = el;
-              }}
-              className="rounded-full border border-ivory/20 px-4 py-2 text-sm text-ivory-dim"
-            >
-              {artist}
-            </li>
-          ))}
-        </ul>
+        <div className="flex flex-col items-center gap-4 border-t border-ivory/10 pt-10">
+          <span className="text-eyebrow uppercase text-ivory-dim/70">Shared the stage with</span>
+          <ul className="flex flex-wrap justify-center gap-x-3 gap-y-2 text-center">
+            {stage.artists.map((artist, i) => (
+              <li
+                key={artist}
+                ref={(el) => {
+                  artistRefs.current[i] = el;
+                }}
+                className="text-sm tracking-wide text-ivory after:ml-3 after:text-ivory-dim/40 after:content-['·'] last:after:content-none"
+              >
+                {artist}
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

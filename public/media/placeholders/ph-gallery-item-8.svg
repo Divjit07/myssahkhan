@@ -1,29 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
   <defs>
-    <linearGradient id="bg--697861415" gradientTransform="rotate(57)">
-      <stop offset="0%" stop-color="#1c1719" />
-      <stop offset="55%" stop-color="#3a2a1c" />
-      <stop offset="100%" stop-color="#cda45e" />
-    </linearGradient>
-    <radialGradient id="spot--697861415" cx="50%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#cda45e" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#cda45e" stop-opacity="0" />
+    <radialGradient id="bg--697861415" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#1c1815" />
+      <stop offset="100%" stop-color="#141210" />
     </radialGradient>
+    <radialGradient id="whisper--697861415" cx="43.22085668798536%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a3895f" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#a3895f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vignette--697861415" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="75%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4" />
+    </linearGradient>
     
     <filter id="grain--697861415">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
       <feComposite operator="over" in2="SourceGraphic"/>
     </filter>
   
   </defs>
   <rect width="1200" height="1500" fill="url(#bg--697861415)" />
-  <rect width="1200" height="1500" fill="url(#spot--697861415)" />
-  <g><polygon points="55.215507466346025,0 122.42821095418185,0 256.8536179298535,1500 -79.20989950932562,1500" fill="#cda45e" opacity="0.12" /><polygon points="459.76899918168783,0 545.2471900116652,0 716.20357167162,1500 288.81261752173305,1500" fill="#cda45e" opacity="0.10" /><polygon points="903.1203006394207,0 985.7623808356002,0 1151.046541227959,1500 737.8361402470618,1500" fill="#cda45e" opacity="0.11" /><polygon points="128.56682538986206,0 177.76718418952078,0 276.1679017888382,1500 30.166107790544643,1500" fill="#cda45e" opacity="0.15" /><polygon points="481.4287112094462,0 552.8967632995918,0 695.8328674798831,1500 338.4926070291549,1500" fill="#cda45e" opacity="0.07" /><polygon points="1046.788860205561,0 1093.7577403234318,0 1187.6955005591735,1500 952.8510999698192,1500" fill="#cda45e" opacity="0.07" /><polygon points="979.4601148925722,0 1070.583632578142,0 1252.8306679492816,1500 797.2130795214325,1500" fill="#cda45e" opacity="0.13" /></g>
-  <g opacity="0.9">
-    <ellipse cx="742.6541729271412" cy="480" rx="135" ry="155.25" fill="black" opacity="0.55" />
-    <path d="M 478.6541729271412 1500 C 478.6541729271412 831, 637.0541729271412 696, 742.6541729271412 682.5 C 848.2541729271412 696, 1006.6541729271412 831, 1006.6541729271412 1500 Z" fill="black" opacity="0.5" />
+  <rect width="1200" height="1500" fill="url(#whisper--697861415)" />
+  <g>
+    <ellipse cx="518.6502802558243" cy="450" rx="105.00000000000001" ry="120.75" fill="black" opacity="0.4" />
+    <path d="M 338.6502802558243 1500 C 338.6502802558243 744, 455.6502802558243 628.5, 518.6502802558243 618 C 581.6502802558243 628.5, 698.6502802558243 744, 698.6502802558243 1500 Z" fill="black" opacity="0.35" />
   </g>
-  <rect width="1200" height="1500" filter="url(#grain--697861415)" opacity="0.6" />
-  <text x="16" y="1484" font-family="ui-monospace, monospace" font-size="16.8" fill="#f3ede2" opacity="0.35">ph · gallery.items[8]</text>
+  <rect width="1200" height="1500" fill="url(#vignette--697861415)" />
+  <rect width="1200" height="1500" filter="url(#grain--697861415)" opacity="0.5" />
+  <rect x="24" y="30" width="1152" height="1440" fill="none" stroke="#f3efe6" stroke-opacity="0.08" stroke-width="1" />
+  <text x="16" y="1484" font-family="ui-monospace, monospace" font-size="14.4" fill="#f3efe6" opacity="0.28">ph · gallery.items[8]</text>
 </svg>

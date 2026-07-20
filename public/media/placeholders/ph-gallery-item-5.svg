@@ -1,29 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
   <defs>
-    <linearGradient id="bg--697861418" gradientTransform="rotate(159)">
-      <stop offset="0%" stop-color="#150c14" />
-      <stop offset="55%" stop-color="#4a1f42" />
-      <stop offset="100%" stop-color="#9a3f7d" />
-    </linearGradient>
-    <radialGradient id="spot--697861418" cx="50%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#9a3f7d" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#9a3f7d" stop-opacity="0" />
+    <radialGradient id="bg--697861418" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#181a1c" />
+      <stop offset="100%" stop-color="#111213" />
     </radialGradient>
+    <radialGradient id="whisper--697861418" cx="48.881874326616526%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a3895f" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#a3895f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vignette--697861418" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="75%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4" />
+    </linearGradient>
     
     <filter id="grain--697861418">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
       <feComposite operator="over" in2="SourceGraphic"/>
     </filter>
   
   </defs>
   <rect width="1200" height="1600" fill="url(#bg--697861418)" />
-  <rect width="1200" height="1600" fill="url(#spot--697861418)" />
-  <g><polygon points="716.0923579707742,0 774.1401376985013,0 890.2356971539557,1600 599.9967985153198,1600" fill="#9a3f7d" opacity="0.07" /><polygon points="72.26465782150626,0 145.48217986151576,0 291.91722394153476,1600 -74.17038625851274,1600" fill="#9a3f7d" opacity="0.06" /><polygon points="78.33105577155948,0 161.66394046414644,0 328.3297098493203,1600 -88.33471361361441,1600" fill="#9a3f7d" opacity="0.16" /><polygon points="481.93442774936557,0 537.1059985170141,0 647.4491400523111,1600 371.59128621406853,1600" fill="#9a3f7d" opacity="0.12" /><polygon points="657.5516109354794,0 730.4273275695741,0 876.1787608377635,1600 511.80017766729,1600" fill="#9a3f7d" opacity="0.14" /></g>
-  <g opacity="0.9">
-    <ellipse cx="661.1686528287828" cy="512" rx="144" ry="165.6" fill="black" opacity="0.55" />
-    <path d="M 397.1686528287828 1600 C 397.1686528287828 886.4000000000001, 555.5686528287828 742.4, 661.1686528287828 728 C 766.7686528287828 742.4, 925.1686528287828 886.4000000000001, 925.1686528287828 1600 Z" fill="black" opacity="0.5" />
+  <rect width="1200" height="1600" fill="url(#whisper--697861418)" />
+  <g>
+    <ellipse cx="586.5824919193983" cy="480" rx="112.00000000000001" ry="128.8" fill="black" opacity="0.4" />
+    <path d="M 406.5824919193983 1600 C 406.5824919193983 793.6, 523.5824919193983 670.4, 586.5824919193983 659.2 C 649.5824919193983 670.4, 766.5824919193983 793.6, 766.5824919193983 1600 Z" fill="black" opacity="0.35" />
   </g>
-  <rect width="1200" height="1600" filter="url(#grain--697861418)" opacity="0.6" />
-  <text x="16" y="1584" font-family="ui-monospace, monospace" font-size="16.8" fill="#f3ede2" opacity="0.35">ph · gallery.items[5]</text>
+  <rect width="1200" height="1600" fill="url(#vignette--697861418)" />
+  <rect width="1200" height="1600" filter="url(#grain--697861418)" opacity="0.5" />
+  <rect x="24" y="32" width="1152" height="1536" fill="none" stroke="#f3efe6" stroke-opacity="0.08" stroke-width="1" />
+  <text x="16" y="1584" font-family="ui-monospace, monospace" font-size="14.4" fill="#f3efe6" opacity="0.28">ph · gallery.items[5]</text>
 </svg>

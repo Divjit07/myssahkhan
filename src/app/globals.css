@@ -1,16 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --color-void: #0a0908;
-  --color-stage: #121011;
-  --color-curtain: #1c1719;
-  --color-ivory: #f3ede2;
-  --color-ivory-dim: #cfc6b8;
-  --color-gold: #cda45e;
-  --color-gold-bright: #e8c689;
-  --color-magenta: #9a3f7d;
-  --color-violet: #4f3b78;
-  --color-danger: #e2735a;
+  /* Near-monochrome editorial palette — black, cream, one restrained
+     brass/champagne accent. Magenta/violet are kept only as rare, very
+     low-opacity whispers (see TINT_GRADIENTS), never a dominant wash. */
+  --color-void: #0a0a09;
+  --color-stage: #111110;
+  --color-curtain: #19180f;
+  --color-ivory: #f3efe6;
+  --color-ivory-dim: #a79e8f;
+  --color-gold: #a3895f;
+  --color-gold-bright: #c9b48a;
+  --color-magenta: #6b4a5a;
+  --color-violet: #4a4658;
+  --color-danger: #c26a4c;
 
   --font-display: var(--font-playfair);
   --font-body: var(--font-manrope);

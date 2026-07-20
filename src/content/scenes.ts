@@ -26,8 +26,15 @@ export const scenes: SceneConfig[] = [
   { id: "invitation", navLabel: "Book", tint: "magenta", backgroundAssetIndex: 4, parallaxDepth: 0.1 },
 ];
 
+/**
+ * Editorial vignette, not stage lighting: a plain black gradient for text
+ * legibility plus a barely-there tint wash (4–6% opacity, desaturated) to
+ * tell chapters apart without reading as colored concert lights. Photography
+ * should carry the mood once real assets land — this is scaffolding, not
+ * decoration.
+ */
 export const TINT_GRADIENTS: Record<SceneTint, string> = {
-  gold: "linear-gradient(180deg, rgba(10,9,8,0.55) 0%, rgba(28,23,25,0.75) 55%, rgba(10,9,8,0.95) 100%), radial-gradient(120% 90% at 50% 20%, rgba(205,164,94,0.22) 0%, rgba(10,9,8,0) 60%)",
-  magenta: "linear-gradient(180deg, rgba(10,9,8,0.55) 0%, rgba(26,15,23,0.78) 55%, rgba(10,9,8,0.95) 100%), radial-gradient(120% 90% at 50% 20%, rgba(154,63,125,0.26) 0%, rgba(10,9,8,0) 60%)",
-  violet: "linear-gradient(180deg, rgba(10,9,8,0.55) 0%, rgba(20,17,32,0.78) 55%, rgba(10,9,8,0.95) 100%), radial-gradient(120% 90% at 50% 20%, rgba(79,59,120,0.28) 0%, rgba(10,9,8,0) 60%)",
+  gold: "linear-gradient(180deg, rgba(10,10,9,0.5) 0%, rgba(10,10,9,0.72) 55%, rgba(10,10,9,0.95) 100%), linear-gradient(180deg, rgba(163,137,95,0.05), rgba(163,137,95,0.05))",
+  magenta: "linear-gradient(180deg, rgba(10,10,9,0.5) 0%, rgba(10,10,9,0.72) 55%, rgba(10,10,9,0.95) 100%), linear-gradient(180deg, rgba(107,74,90,0.05), rgba(107,74,90,0.05))",
+  violet: "linear-gradient(180deg, rgba(10,10,9,0.5) 0%, rgba(10,10,9,0.72) 55%, rgba(10,10,9,0.95) 100%), linear-gradient(180deg, rgba(74,70,88,0.05), rgba(74,70,88,0.05))",
 };

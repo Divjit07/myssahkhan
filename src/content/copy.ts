@@ -23,7 +23,7 @@ export const socials = [
 export const hero = {
   eyebrow: "Singer · Performer · Recording Artist",
   headline: "MYSSAH",
-  statement: "A Canadian voice carrying Bollywood, Pakistani, and Hollywood stages worldwide.",
+  statement: "A Canadian voice bringing Bollywood, Pakistani, and Hollywood sound to stages worldwide.",
   cta: "Book Myssah",
 };
 
@@ -33,7 +33,7 @@ export const story = {
   // Rewritten from the old about.html bio into premium editorial copy (~150 words).
   paragraphs: [
     "Myssah is a Canadian singer and performer whose voice moves fluidly between the romance of Bollywood, the soul of Pakistani classics, and the polish of Hollywood crossover pop. Raised between cultures, she built a sound that feels equally at home in a wedding hall in Toronto and a concert stage in Dubai.",
-    "Her rise carried her from South Asian community stages to sharing the bill with icons of the industry, and onto the IIFA green carpet in Toronto — a milestone that marked her arrival on an international stage. Every performance since has been built on the same instinct: meet the room, read the moment, deliver a show people remember.",
+    "Her rise carried her from South Asian community stages to sharing the bill with icons of the industry. That arc culminated on the IIFA green carpet in Toronto — a milestone that marked her arrival on the international stage. Every performance since has been built on the same instinct: meet the room, read the moment, deliver a show people remember.",
     "Today Myssah performs across continents for audiences who want more than a cover set — they want a voice that understands both where the music comes from and where it's going.",
   ],
   countries: ["Canada", "United States", "UAE", "India", "Pakistan", "United Kingdom", "Malaysia", "Dominican Republic"],

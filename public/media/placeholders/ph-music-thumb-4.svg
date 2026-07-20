@@ -1,29 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
   <defs>
-    <linearGradient id="bg-1884321365" gradientTransform="rotate(154)">
-      <stop offset="0%" stop-color="#150c14" />
-      <stop offset="55%" stop-color="#4a1f42" />
-      <stop offset="100%" stop-color="#9a3f7d" />
-    </linearGradient>
-    <radialGradient id="spot-1884321365" cx="50%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#9a3f7d" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#9a3f7d" stop-opacity="0" />
+    <radialGradient id="bg-1884321365" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#181a1c" />
+      <stop offset="100%" stop-color="#111213" />
     </radialGradient>
+    <radialGradient id="whisper-1884321365" cx="48.57735765166581%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a3895f" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#a3895f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vignette-1884321365" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="75%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4" />
+    </linearGradient>
     
     <filter id="grain-1884321365">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
       <feComposite operator="over" in2="SourceGraphic"/>
     </filter>
   
   </defs>
   <rect width="1280" height="720" fill="url(#bg-1884321365)" />
-  <rect width="1280" height="720" fill="url(#spot-1884321365)" />
-  <g><polygon points="145.44867604970932,0 201.197807559371,0 312.69607057869433,720 33.950413030385974,720" fill="#9a3f7d" opacity="0.11" /><polygon points="658.6326569318771,0 712.961142489314,0 821.618113604188,720 549.9756858170033,720" fill="#9a3f7d" opacity="0.15" /><polygon points="975.303221642971,0 1032.308320888877,0 1146.3185193806887,720 861.2930231511593,720" fill="#9a3f7d" opacity="0.15" /><polygon points="304.01183158159256,0 377.7315895348787,0 525.1711054414511,720 156.5723156750202,720" fill="#9a3f7d" opacity="0.07" /><polygon points="470.858810544014,0 534.4835561007261,0 661.7330472141505,720 343.6093194305897,720" fill="#9a3f7d" opacity="0.11" /><polygon points="660.2663627266884,0 748.7699610978365,0 925.7771578401328,720 483.25916598439215,720" fill="#9a3f7d" opacity="0.06" /></g>
-  <g opacity="0.9">
-    <ellipse cx="463.76756748557085" cy="230.4" rx="64.8" ry="74.52" fill="black" opacity="0.55" />
-    <path d="M 182.16756748557083 720 C 182.16756748557083 398.88, 351.1275674855708 334.08000000000004, 463.76756748557085 327.6 C 576.4075674855709 334.08000000000004, 745.3675674855708 398.88, 745.3675674855708 720 Z" fill="black" opacity="0.5" />
+  <rect width="1280" height="720" fill="url(#whisper-1884321365)" />
+  <g>
+    <ellipse cx="621.7901779413223" cy="216" rx="50.400000000000006" ry="57.96" fill="black" opacity="0.4" />
+    <path d="M 429.7901779413223 720 C 429.7901779413223 357.12, 554.5901779413223 301.68, 621.7901779413223 296.64 C 688.9901779413224 301.68, 813.7901779413223 357.12, 813.7901779413223 720 Z" fill="black" opacity="0.35" />
   </g>
-  <rect width="1280" height="720" filter="url(#grain-1884321365)" opacity="0.6" />
-  <text x="16" y="704" font-family="ui-monospace, monospace" font-size="17.92" fill="#f3ede2" opacity="0.35">ph · music.videoThumbs[4]</text>
+  <rect width="1280" height="720" fill="url(#vignette-1884321365)" />
+  <rect width="1280" height="720" filter="url(#grain-1884321365)" opacity="0.5" />
+  <rect x="25.6" y="14.4" width="1228.8" height="691.1999999999999" fill="none" stroke="#f3efe6" stroke-opacity="0.08" stroke-width="1" />
+  <text x="16" y="704" font-family="ui-monospace, monospace" font-size="15.36" fill="#f3efe6" opacity="0.28">ph · music.videoThumbs[4]</text>
 </svg>

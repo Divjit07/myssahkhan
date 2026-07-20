@@ -1,29 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 2400 1350">
   <defs>
-    <linearGradient id="bg-1537982812" gradientTransform="rotate(316)">
-      <stop offset="0%" stop-color="#0f0c1a" />
-      <stop offset="55%" stop-color="#2a1f4a" />
-      <stop offset="100%" stop-color="#4f3b78" />
-    </linearGradient>
-    <radialGradient id="spot-1537982812" cx="50%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#4f3b78" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#4f3b78" stop-opacity="0" />
+    <radialGradient id="bg-1537982812" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#161513" />
+      <stop offset="100%" stop-color="#0e0d0c" />
     </radialGradient>
+    <radialGradient id="whisper-1537982812" cx="57.59702299255878%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a3895f" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#a3895f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vignette-1537982812" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="75%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4" />
+    </linearGradient>
     
     <filter id="grain-1537982812">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
       <feComposite operator="over" in2="SourceGraphic"/>
     </filter>
   
   </defs>
   <rect width="2400" height="1350" fill="url(#bg-1537982812)" />
-  <rect width="2400" height="1350" fill="url(#spot-1537982812)" />
-  <g><polygon points="728.9073748514056,0 807.6692405138165,0 965.1929718386382,1350 571.3836435265839,1350" fill="#4f3b78" opacity="0.07" /><polygon points="1568.9281426370144,0 1750.4343471564353,0 2113.446756195277,1350 1205.9157335981727,1350" fill="#4f3b78" opacity="0.06" /><polygon points="2117.6509380340576,0 2206.546816125512,0 2384.338572308421,1350 1939.8591818511486,1350" fill="#4f3b78" opacity="0.12" /><polygon points="292.4046825617552,0 436.5374742988497,0 724.8030577730387,1350 4.139099087566137,1350" fill="#4f3b78" opacity="0.14" /><polygon points="2131.5769717097282,0 2251.9763221945614,0 2492.7750231642276,1350 1890.778270740062,1350" fill="#4f3b78" opacity="0.13" /><polygon points="1748.9007521420717,0 1853.5150908753276,0 2062.7437683418393,1350 1539.67207467556,1350" fill="#4f3b78" opacity="0.12" /></g>
-  <g opacity="0.9">
-    <ellipse cx="933.2982262596488" cy="432" rx="121.5" ry="139.725" fill="black" opacity="0.55" />
-    <path d="M 405.2982262596488 1350 C 405.2982262596488 747.9000000000001, 722.0982262596488 626.4, 933.2982262596488 614.25 C 1144.4982262596488 626.4, 1461.2982262596488 747.9000000000001, 1461.2982262596488 1350 Z" fill="black" opacity="0.5" />
+  <rect width="2400" height="1350" fill="url(#whisper-1537982812)" />
+  <g>
+    <ellipse cx="1382.3285518214107" cy="405" rx="94.50000000000001" ry="108.67500000000001" fill="black" opacity="0.4" />
+    <path d="M 1022.3285518214107 1350 C 1022.3285518214107 669.6, 1256.3285518214107 565.6500000000001, 1382.3285518214107 556.2 C 1508.3285518214107 565.6500000000001, 1742.3285518214107 669.6, 1742.3285518214107 1350 Z" fill="black" opacity="0.35" />
   </g>
-  <rect width="2400" height="1350" filter="url(#grain-1537982812)" opacity="0.6" />
-  <text x="16" y="1334" font-family="ui-monospace, monospace" font-size="33.6" fill="#f3ede2" opacity="0.35">ph · scene.transitions[3]</text>
+  <rect width="2400" height="1350" fill="url(#vignette-1537982812)" />
+  <rect width="2400" height="1350" filter="url(#grain-1537982812)" opacity="0.5" />
+  <rect x="48" y="27" width="2304" height="1296" fill="none" stroke="#f3efe6" stroke-opacity="0.08" stroke-width="1" />
+  <text x="16" y="1334" font-family="ui-monospace, monospace" font-size="28.8" fill="#f3efe6" opacity="0.28">ph · scene.transitions[3]</text>
 </svg>

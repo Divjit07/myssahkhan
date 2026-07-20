@@ -1,29 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
   <defs>
-    <linearGradient id="bg-1884321363" gradientTransform="rotate(261)">
-      <stop offset="0%" stop-color="#0f0c1a" />
-      <stop offset="55%" stop-color="#2a1f4a" />
-      <stop offset="100%" stop-color="#4f3b78" />
-    </linearGradient>
-    <radialGradient id="spot-1884321363" cx="50%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#4f3b78" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#4f3b78" stop-opacity="0" />
+    <radialGradient id="bg-1884321363" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#161513" />
+      <stop offset="100%" stop-color="#0e0d0c" />
     </radialGradient>
+    <radialGradient id="whisper-1884321363" cx="54.54338745679706%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a3895f" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#a3895f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vignette-1884321363" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="75%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4" />
+    </linearGradient>
     
     <filter id="grain-1884321363">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
       <feComposite operator="over" in2="SourceGraphic"/>
     </filter>
   
   </defs>
   <rect width="1280" height="720" fill="url(#bg-1884321363)" />
-  <rect width="1280" height="720" fill="url(#spot-1884321363)" />
-  <g><polygon points="1118.8599610328674,0 1172.9615968704225,0 1281.1648685455323,720 1010.6566893577576,720" fill="#4f3b78" opacity="0.11" /><polygon points="496.79437041282654,0 547.3042105972767,0 648.323890966177,720 395.7746900439262,720" fill="#4f3b78" opacity="0.07" /><polygon points="820.3177601099014,0 865.557792687416,0 956.0378578424454,720 729.8376949548722,720" fill="#4f3b78" opacity="0.10" /><polygon points="693.3446881175041,0 745.4789641290903,0 849.7475161522627,720 589.0761360943318,720" fill="#4f3b78" opacity="0.07" /><polygon points="1164.7687137126923,0 1222.328422406316,0 1337.447839793563,720 1049.6492963254452,720" fill="#4f3b78" opacity="0.13" /></g>
-  <g opacity="0.9">
-    <ellipse cx="550.9410170018673" cy="230.4" rx="64.8" ry="74.52" fill="black" opacity="0.55" />
-    <path d="M 269.34101700186727 720 C 269.34101700186727 398.88, 438.3010170018673 334.08000000000004, 550.9410170018673 327.6 C 663.5810170018673 334.08000000000004, 832.5410170018673 398.88, 832.5410170018673 720 Z" fill="black" opacity="0.5" />
+  <rect width="1280" height="720" fill="url(#whisper-1884321363)" />
+  <g>
+    <ellipse cx="698.1553594470024" cy="216" rx="50.400000000000006" ry="57.96" fill="black" opacity="0.4" />
+    <path d="M 506.1553594470024 720 C 506.1553594470024 357.12, 630.9553594470024 301.68, 698.1553594470024 296.64 C 765.3553594470025 301.68, 890.1553594470024 357.12, 890.1553594470024 720 Z" fill="black" opacity="0.35" />
   </g>
-  <rect width="1280" height="720" filter="url(#grain-1884321363)" opacity="0.6" />
-  <text x="16" y="704" font-family="ui-monospace, monospace" font-size="17.92" fill="#f3ede2" opacity="0.35">ph · music.videoThumbs[2]</text>
+  <rect width="1280" height="720" fill="url(#vignette-1884321363)" />
+  <rect width="1280" height="720" filter="url(#grain-1884321363)" opacity="0.5" />
+  <rect x="25.6" y="14.4" width="1228.8" height="691.1999999999999" fill="none" stroke="#f3efe6" stroke-opacity="0.08" stroke-width="1" />
+  <text x="16" y="704" font-family="ui-monospace, monospace" font-size="15.36" fill="#f3efe6" opacity="0.28">ph · music.videoThumbs[2]</text>
 </svg>

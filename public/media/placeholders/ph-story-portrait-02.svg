@@ -1,29 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2000" viewBox="0 0 1500 2000">
   <defs>
-    <linearGradient id="bg-1978125468" gradientTransform="rotate(258)">
-      <stop offset="0%" stop-color="#1c1719" />
-      <stop offset="55%" stop-color="#3a2a1c" />
-      <stop offset="100%" stop-color="#cda45e" />
-    </linearGradient>
-    <radialGradient id="spot-1978125468" cx="50%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#cda45e" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#cda45e" stop-opacity="0" />
+    <radialGradient id="bg-1978125468" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#1c1815" />
+      <stop offset="100%" stop-color="#141210" />
     </radialGradient>
+    <radialGradient id="whisper-1978125468" cx="54.34970078524203%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a3895f" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#a3895f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vignette-1978125468" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="75%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4" />
+    </linearGradient>
     
     <filter id="grain-1978125468">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.05 0"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"/>
       <feComposite operator="over" in2="SourceGraphic"/>
     </filter>
   
   </defs>
   <rect width="1500" height="2000" fill="url(#bg-1978125468)" />
-  <rect width="1500" height="2000" fill="url(#spot-1978125468)" />
-  <g><polygon points="27.62902050744742,0 81.7362433928065,0 189.95068916352466,2000 -80.58542526327074,2000" fill="#cda45e" opacity="0.13" /><polygon points="431.20011733844876,0 542.6213824062143,0 765.4639125417452,2000 208.3575872029178,2000" fill="#cda45e" opacity="0.13" /><polygon points="1153.792713652365,0 1239.0926857874729,0 1409.6926300576888,2000 983.192769382149,2000" fill="#cda45e" opacity="0.10" /><polygon points="275.8450582623482,0 345.72630832437426,0 485.4888084484264,2000 136.082558138296,2000" fill="#cda45e" opacity="0.16" /><polygon points="936.7740314919502,0 1048.6102313082665,0 1272.2826309408993,2000 713.1016318593174,2000" fill="#cda45e" opacity="0.07" /><polygon points="398.28256925102323,0 487.8137981391046,0 666.8762559152674,2000 219.22011147486046,2000" fill="#cda45e" opacity="0.16" /></g>
-  <g opacity="0.9">
-    <ellipse cx="886.2208854057825" cy="640" rx="180" ry="206.99999999999997" fill="black" opacity="0.55" />
-    <path d="M 556.2208854057825 2000 C 556.2208854057825 1108, 754.2208854057825 928, 886.2208854057825 910 C 1018.2208854057825 928, 1216.2208854057826 1108, 1216.2208854057826 2000 Z" fill="black" opacity="0.5" />
+  <rect width="1500" height="2000" fill="url(#whisper-1978125468)" />
+  <g>
+    <ellipse cx="815.2455117786304" cy="600" rx="140" ry="161" fill="black" opacity="0.4" />
+    <path d="M 590.2455117786304 2000 C 590.2455117786304 992, 736.4955117786304 838, 815.2455117786304 824 C 893.9955117786304 838, 1040.2455117786303 992, 1040.2455117786303 2000 Z" fill="black" opacity="0.35" />
   </g>
-  <rect width="1500" height="2000" filter="url(#grain-1978125468)" opacity="0.6" />
-  <text x="16" y="1984" font-family="ui-monospace, monospace" font-size="21" fill="#f3ede2" opacity="0.35">ph · story.portrait02</text>
+  <rect width="1500" height="2000" fill="url(#vignette-1978125468)" />
+  <rect width="1500" height="2000" filter="url(#grain-1978125468)" opacity="0.5" />
+  <rect x="30" y="40" width="1440" height="1920" fill="none" stroke="#f3efe6" stroke-opacity="0.08" stroke-width="1" />
+  <text x="16" y="1984" font-family="ui-monospace, monospace" font-size="18" fill="#f3efe6" opacity="0.28">ph · story.portrait02</text>
 </svg>

@@ -14,12 +14,14 @@ type ButtonProps = BaseProps & { href?: undefined } & Omit<
     "className"
   >;
 
+// Sharp corners, thin rule, slow deliberate color transition — a quiet
+// invert on hover rather than a bouncy lift. No filled pill, no shadow.
 const base =
-  "focus-ring inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold tracking-wide uppercase transition-transform duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 min-h-11";
+  "focus-ring inline-flex min-h-11 items-center justify-center gap-2 border px-8 py-3.5 text-xs font-medium uppercase tracking-[0.2em] transition-colors duration-500 ease-out disabled:pointer-events-none disabled:opacity-40";
 
 const variants = {
-  solid: "bg-gold text-void hover:bg-gold-bright",
-  outline: "border border-ivory/40 text-ivory hover:border-gold hover:text-gold-bright",
+  solid: "border-ivory bg-ivory text-void hover:bg-transparent hover:text-ivory",
+  outline: "border-ivory/40 text-ivory hover:border-ivory hover:bg-ivory hover:text-void",
 };
 
 export function CTAButton(props: LinkProps | ButtonProps) {
